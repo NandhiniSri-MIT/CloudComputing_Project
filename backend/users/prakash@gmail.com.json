@@ -1,0 +1,23 @@
+{
+  "email": "prakash@gmail.com",
+  "name": "prakash",
+  "password": "prakash@123#",
+  "cart": [
+    {
+      "itemId": "Ramen Bowl",
+      "name": "Ramen Bowl",
+      "price": 350,
+      "origin": "Japan",
+      "speciality": "Savory broth with noodles & toppings",
+      "quantity": 1
+    },
+    {
+      "itemId": "Biryani",
+      "name": "Biryani",
+      "price": 300,
+      "origin": "India",
+      "speciality": "Aromatic & flavorful",
+      "quantity": 1
+    }
+  ]
+}

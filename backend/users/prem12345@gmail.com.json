@@ -1,0 +1,28 @@
+{
+  "email": "prem12345@gmail.com",
+  "name": "Prem",
+  "password": "Prem1234@#12",
+  "cart": [
+    {
+      "name": "Biryani",
+      "price": 300,
+      "origin": "India",
+      "speciality": "Aromatic & flavorful",
+      "quantity": 1
+    },
+    {
+      "name": "Tacos",
+      "price": 800,
+      "origin": "Mexico",
+      "speciality": "Spicy & crunchy",
+      "quantity": 1
+    },
+    {
+      "name": "Lasagna",
+      "price": 720,
+      "origin": "Italy",
+      "speciality": "Layered pasta with cheese & sauce",
+      "quantity": 1
+    }
+  ]
+}
